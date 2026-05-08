@@ -1,0 +1,4 @@
+{
+    "__MANIFEST_APP_TITLE_Application title": "DHIS2 Small Multiples",
+    "__MANIFEST_APP_DESCRIPTION_Application description": "DHIS2 dashboard plugin that renders a line visualization as a grid of small multiples (facet_wrap)"
+}
